@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "packageName": "ru.verbena.im",
-  "enabled": false,
+  "enabled": true,
   "versionCode": 606,
   "versionName": "6.0.0 — v11.42",
-  "notes": "Проверка обновлений через GitHub; ручная проверка в настройках."
+  "notes": "Первый публичный выпуск Verbena IM."
 }
