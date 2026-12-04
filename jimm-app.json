@@ -1,0 +1,28 @@
+{
+  "$schema": "https://jimm.online/store/manifest.schema.json",
+  "schema": 1,
+  "id": "verbena-im",
+  "name": "Verbena IM",
+  "summary": "ICQ-мессенджер для Android с голосовыми звонками и семью скинами",
+  "description": "Клиент для Jimm.online с перепиской, историей сообщений, статусами и голосовыми звонками WebRTC. Семь скинов, HD-иконки, 3D-смайлы и импорт смайлпаков. Передача файлов OFT2 экспериментальная. Расширенные функции доступны в течение 30-дневного пробного периода, затем требуют активации лицензии. Базовая переписка остаётся доступной. Исходный код не опубликован.",
+  "icon": "https://raw.githubusercontent.com/saneksamar-hue/Verbena-IM/main/images/icon.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/saneksamar-hue/Verbena-IM/main/images/skins.png"
+  ],
+  "category": "client",
+  "developer": {
+    "name": "saneksamar-hue",
+    "url": "https://github.com/saneksamar-hue"
+  },
+  "homepage": "https://github.com/saneksamar-hue/Verbena-IM",
+  "platforms": [
+    {
+      "os": "android",
+      "min_version": "6.0",
+      "source": {
+        "type": "github",
+        "repo": "saneksamar-hue/Verbena-IM"
+      }
+    }
+  ]
+}
